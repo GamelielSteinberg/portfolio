@@ -1,0 +1,36 @@
+{
+  "slug": "urbanmarginal",
+  "status": "published",
+  "title": "UrbanMarginal",
+  "summary": "Développement d’un jeu vidéo multijoueur",
+  "description": "Architecture : Application unique client-serveur en Java (sockets réseau, patron MVC, interface graphique Swing via WindowBuilder).\n\nGameplay temps réel : Sélection d’avatar, génération aléatoire d’arène, déplacements, tirs de boules de feu asynchrones, calcul des dégâts/soins et gestion des collisions.\n\nInteractions : Messagerie instantanée synchronisée entre tous les joueurs connectés et retour audio événementiel.",
+  "context": "academic",
+  "context_detail": "BTS SIO",
+  "organization": "",
+  "started_on": "2025-01-01",
+  "completed_on": "2025-03-01",
+  "domain": "Logiciel",
+  "technologies": "Java, Java Swing",
+  "image_url": null,
+  "repository_url": "https://github.com/GamelielSteinberg/UrbanMarginal",
+  "demo_url": null,
+  "featured": false,
+  "published_at": "2026-12-10T12:49:47Z",
+  "images": [
+    {
+      "file": "c482990aacfe2c14eedecf0a611cfc1e.jpg",
+      "alt_text": "Écran de choix du personnage.",
+      "caption": "Écran de choix du personnage."
+    },
+    {
+      "file": "543099fbc99138d9444dc7a546f6983b.jpg",
+      "alt_text": "Écran de démarrage, choix de lancer un serveur ou un client.",
+      "caption": "Écran de démarrage, choix de lancer un serveur ou un client."
+    },
+    {
+      "file": "1f5c334f4ad2c304cef5f25962d0a4c1.jpg",
+      "alt_text": "Aperçu de l’arène de jeu en cours de partie.",
+      "caption": "Aperçu de l’arène de jeu en cours de partie."
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "slug": "mediatekformation",
+  "status": "published",
+  "title": "mediatekformation",
+  "summary": "MediaTekFormation — Application web MVC & Tests automatisés (PHP / Symfony)",
+  "description": "Dans le cadre du BTS SIO, conception et maintenance d’une plateforme de formations vidéo structurée autour de 4 entités Doctrine (Formation, Playlist, Categorie, User). Implémentation de l’authentification administrateur, création de formulaires typés, alimentation via DataFixtures et couverture complète par tests PHPUnit (validations d’entités, requêtes Repositories et contrôleurs) accompagnée d’un suivi qualité sous SonarQube.",
+  "context": "academic",
+  "context_detail": "BTS SIO",
+  "organization": "",
+  "started_on": "2025-12-01",
+  "completed_on": "2026-02-01",
+  "domain": "Web",
+  "technologies": "HTML,CSS,PHP,Symfony,Twig,MySQL",
+  "image_url": null,
+  "repository_url": "https://github.com/GamelielSteinberg/mediatekformation",
+  "demo_url": null,
+  "featured": false,
+  "published_at": "2026-12-14T10:37:04Z",
+  "images": [
+    { "file": "aade2ff537ff2227a70a4c62b76274b3.jpg", "alt_text": "Page d’accueil du site.", "caption": "Page d’accueil du site." },
+    { "file": "a13901ef868015eec02fb6fb0405f3c5.jpg", "alt_text": "Liste des formations disponibles.", "caption": "Liste des formations disponibles." },
+    { "file": "8325930d8e8d949d24deab1b2a73ab2c.jpg", "alt_text": "Détails d’une formation.", "caption": "Détails d’une formation." },
+    { "file": "754dfa3a22df5ab865d02ffdff3bde65.jpg", "alt_text": "Liste des playlists disponibles.", "caption": "Liste des playlists disponibles." },
+    { "file": "845f811452dfe25c88193964c59816d0.jpg", "alt_text": "Détails d’une playlist.", "caption": "Détails d’une playlist." },
+    { "file": "39c3e84316ee2c93bc20113d4447a077.png", "alt_text": "Page d’authentification : accès back-office.", "caption": "Page d’authentification : accès back-office." },
+    { "file": "87f858495c9451708c2d96f2783ca7b4.png", "alt_text": "Administration : gestion des formations.", "caption": "Administration : gestion des formations." },
+    { "file": "b1aee6b85078eecde77ac798d7038e17.png", "alt_text": "Administration : modification des détails d’une formation.", "caption": "Administration : modification des détails d’une formation." },
+    { "file": "b0c549609795389ae0badf8bc11da890.png", "alt_text": "Administration : gestion des playlists.", "caption": "Administration : gestion des playlists." },
+    { "file": "2391c15f3346ccc0b7382832571a2b7e.png", "alt_text": "Administration : gestion des catégories.", "caption": "Administration : gestion des catégories." }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "slug": "corelab",
+  "status": "published",
+  "title": "CoreLab",
+  "summary": "Application web pédagogique pour gérer les utilisateurs, les promotions, les cours, les leçons et les quiz au sein d’une plateforme centralisée.",
+  "description": "CoreLab est une application web réalisée en projet de groupe, et qui prend la forme d’une plateforme pédagogique.\n\nL’objectif est de permettre aux administrateurs de gérer les utilisateurs, les promotions, les cours, les leçons et les quiz, tout en proposant aux étudiants un accès adapté à leur rôle.\n\nLe projet m’a permis de travailler sur une application full-stack avec une API REST en Java-Spring Boot et une interface en TypeScript-Angular. J’y ai notamment abordé la gestion des sessions et des droits d’accès, ainsi que les liens entre les cours et les leçons.\n\nCette réalisation m’a fait progresser sur la structuration d’une application, la communication entre frontend et backend et la sécurisation des routes et des API.",
+  "context": "academic",
+  "context_detail": "préMSC",
+  "organization": "Epitech",
+  "started_on": "2026-10-01",
+  "completed_on": "2026-11-01",
+  "domain": "Web",
+  "technologies": "Java,Spring Boot,TypeScript,Angular",
+  "image_url": null,
+  "repository_url": "https://github.com/GamelielSteinberg/CoreLab",
+  "demo_url": null,
+  "featured": false,
+  "published_at": "2026-12-14T10:38:03Z",
+  "images": []
+}

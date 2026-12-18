@@ -1,0 +1,18 @@
+.filter-row{display:flex;align-items:end;gap:14px;flex-wrap:wrap;margin:50px 0 30px;padding:20px;background:#e9ece5}
+.filter-field{display:grid;gap:6px;color:#71806f;font:10px var(--mono);letter-spacing:.05em;text-transform:uppercase}
+.filter-control{min-width:145px;border:1px solid #d5dbd2;background:#f9faf7;color:var(--ink);padding:10px 12px;font:12px var(--sans);text-transform:none;letter-spacing:normal}
+.filter-control:focus,.filter-reset:focus-visible{outline:2px solid #82a849;outline-offset:2px}
+.filter-reset{border:0;background:transparent;color:#576b44;padding:11px 8px;font-size:11px;font-weight:700}
+.filter-reset:hover{text-decoration:underline}
+.filter-result{margin-left:auto;color:#71806f;font:10px var(--mono)}
+.filter-row .filter-field{flex:1;min-width:145px}
+.project-entry[hidden]{display:none}
+.project-date{margin-top:7px;color:#71806f;font:10px var(--mono);letter-spacing:.03em}
+.project-context-details{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px;color:#71806f;font:10px var(--mono)}
+.project-context-details span{padding:7px 10px;border:1px solid #d5dbd2;border-radius:20px}
+.empty-filter{padding:42px 12px;color:#71806f;text-align:center;font-size:13px}
+.admin-row-actions{display:flex;align-items:center;gap:12px}
+.admin-row-actions form{margin:0}
+.preview-notice{margin:0 auto;padding:10px 20px;background:#f5ead1;color:#765718;text-align:center;font:11px var(--mono)}
+@media(max-width:600px){.filter-row{align-items:stretch;gap:10px;padding:14px}.filter-field{flex:1;min-width:calc(50% - 8px)}.filter-control{min-width:0;width:100%}.filter-result{margin-left:0;align-self:center}}
+@media(max-width:600px){.filter-row .filter-field{min-width:calc(50% - 8px)}}
