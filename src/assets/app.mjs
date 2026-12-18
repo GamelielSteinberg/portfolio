@@ -106,7 +106,20 @@ function renderProject(data) {
   const images = data.images || project.images || [];
   document.title = `${project.title} · Gameliel Steinberg`;
   const gallery = images.length ? `<div class="project-gallery">${images.map((image, index) => `<figure class="gallery-item ${index === 0 ? 'gallery-cover' : ''}"><img src="${esc(projectImage(image))}" alt="${esc(image.alt_text || image.caption || project.title)}" loading="${index ? 'lazy' : 'eager'}">${image.caption ? `<figcaption>${esc(image.caption)}</figcaption>` : ''}</figure>`).join('')}</div>` : project.image_url ? `<div class="detail-image"><img src="${esc(project.image_url)}" alt="Illustration de ${esc(project.title)}"></div>` : `<div class="detail-image"><div class="visual-placeholder"><span>${esc(String(project.domain || 'IT').slice(0, 2).toUpperCase())}</span></div></div>`;
-  frame(`<main class="wrap project-detail"><a class="back-link" href="/projects">← Tous les projets</a><div class="detail-top"><span class="section-kicker">${esc(contextLabels[project.context] || 'Projet')} · ${esc(project.domain)}</span><h1>${esc(project.title)}<span class="period">.</span></h1><p class="detail-summary">${esc(project.summary)}</p><div class="project-context-details">${projectPeriod(project) ? `<span>${esc(projectPeriod(project))}</span>` : ''}${project.context_detail ? `<span>${esc(project.context_detail)}</span>` : ''}${project.organization ? `<span>${esc(project.organization)}</span>` : ''}</div><div class="tags">${tags(project.technologies).map((tag) => `<span class="tag">${esc(tag)}</span>`).join('')}</div></div>${gallery}<div class="detail-body"><span class="section-kicker">À PROPOS DU PROJET</span><div><p>${esc(project.description).replace(/\n/g, '<br>')}</p><div class="detail-links">${project.repository_url ? `<a class="button button-dark" href="${esc(project.repository_url)}" target="_blank" rel="noopener noreferrer">Voir le code ↗</a>` : ''}${project.demo_url ? `<a class="text-link" href="${esc(project.demo_url)}" target="_blank" rel="noopener noreferrer">Voir la démo ↗</a>` : ''}</div></div></div></main>`);
+  const links = project.repository_url || project.demo_url ? `<div class="detail-links">${project.repository_url ? `<a class="button button-dark" href="${esc(project.repository_url)}" target="_blank" rel="noopener noreferrer">Voir le code ↗</a>` : ''}${project.demo_url ? `<a class="text-link" href="${esc(project.demo_url)}" target="_blank" rel="noopener noreferrer">Voir la démo ↗</a>` : ''}</div>` : '';
+  frame(`<main class="wrap project-detail">
+    <a class="back-link" href="/projects">← Tous les projets</a>
+    <div class="detail-top">
+      <span class="section-kicker">${esc(contextLabels[project.context] || 'Projet')} · ${esc(project.domain)}</span>
+      <h1>${esc(project.title)}<span class="period">.</span></h1>
+      <p class="detail-summary">${esc(project.summary)}</p>
+      <div class="project-context-details">${projectPeriod(project) ? `<span>${esc(projectPeriod(project))}</span>` : ''}${project.context_detail ? `<span>${esc(project.context_detail)}</span>` : ''}${project.organization ? `<span>${esc(project.organization)}</span>` : ''}</div>
+      <div class="tags">${tags(project.technologies).map((tag) => `<span class="tag">${esc(tag)}</span>`).join('')}</div>
+      ${links}
+    </div>
+    ${gallery}
+    <div class="detail-body"><span class="section-kicker">À PROPOS DU PROJET</span><div><p>${esc(project.description).replace(/\n/g, '<br>')}</p></div></div>
+  </main>`);
 }
 
 function renderProjectRoute() {
