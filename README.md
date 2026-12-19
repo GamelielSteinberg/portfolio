@@ -26,3 +26,7 @@ Ouvre http://127.0.0.1:8000. La commande reconstruit le site au démarrage. Rela
 Le workflow `.github/workflows/pages.yml` construit et publie le site à chaque envoi sur `main`. Dans **Settings → Pages → Build and deployment**, la source doit être **GitHub Actions**. Le chemin du dépôt est fourni au build par GitHub Pages. Le site fonctionne également avec un domaine personnalisé.
 
 Le dossier `_site/` est généré et peut être supprimé. Ne le modifie pas directement.
+
+## Mettre à jour le CV
+
+Remplace src/assets/cv-gameliel-steinberg.pdf par le PDF destiné au public. Le bouton de l’accueil utilise ce fichier et propose son téléchargement. Vérifie les coordonnées présentes dans le PDF avant de publier, puis envoie la modification sur main.
