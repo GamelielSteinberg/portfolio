@@ -50,12 +50,12 @@
     {
       "file": "resultats-quiz.png",
       "alt_text": "Résultats par quiz : scores, tentatives et repérage des étudiants à accompagner.",
-      "caption": "Résultats par quiz : scores, tentatives et repérage des étudiants à accompagner. Noms anonymisés."
+      "caption": "Résultats par quiz : scores, tentatives et repérage des étudiants à accompagner."
     },
     {
       "file": "gestion-utilisateurs.png",
       "alt_text": "Gestion des utilisateurs : import CSV et consultation des rôles.",
-      "caption": "Gestion des utilisateurs : import CSV et consultation des rôles. Noms des étudiants anonymisés."
+      "caption": "Gestion des utilisateurs : import CSV et consultation des rôles."
     }
   ]
 }
