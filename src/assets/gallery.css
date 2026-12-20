@@ -37,3 +37,5 @@
 .image-delete-button:hover{text-decoration:underline}
 @media(max-width:600px){.project-gallery,.image-manager-grid{grid-template-columns:1fr}.gallery-cover{grid-column:auto}.gallery-item img{min-height:180px}.image-upload-form{align-items:stretch;flex-direction:column}.image-upload-form .button{align-self:flex-start}.managed-image-preview{height:200px}}
 .detail-top .detail-links{flex-wrap:wrap}
+
+.project-gallery .gallery-item img{height:auto;min-height:0;max-height:none;object-fit:contain}

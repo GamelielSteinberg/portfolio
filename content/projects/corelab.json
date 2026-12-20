@@ -16,5 +16,46 @@
   "demo_url": null,
   "featured": false,
   "published_at": "2026-12-14T10:38:03Z",
-  "images": []
+  "images": [
+    {
+      "file": "espace-etudiant-cours.png",
+      "alt_text": "Espace étudiant : liste des cours, progression et accès aux quiz associés.",
+      "caption": "Espace étudiant : liste des cours, progression et accès aux quiz associés."
+    },
+    {
+      "file": "tableau-de-bord-etudiant.png",
+      "alt_text": "Tableau de bord étudiant : promotion, cours et vitrine des styles débloqués.",
+      "caption": "Tableau de bord étudiant : promotion, cours et vitrine des styles débloqués."
+    },
+    {
+      "file": "tableau-de-bord-admin.png",
+      "alt_text": "Tableau de bord administrateur : accès aux principales fonctions de gestion.",
+      "caption": "Tableau de bord administrateur : accès aux principales fonctions de gestion."
+    },
+    {
+      "file": "gestion-cours.png",
+      "alt_text": "Administration des cours : formulaire de création et accès à la gestion des cours.",
+      "caption": "Administration des cours : formulaire de création et accès à la gestion des cours."
+    },
+    {
+      "file": "edition-lecon.png",
+      "alt_text": "Édition d’une leçon : titre, description, contenu HTML et cours associés.",
+      "caption": "Édition d’une leçon : titre, description, contenu HTML et cours associés."
+    },
+    {
+      "file": "gestion-quiz.png",
+      "alt_text": "Gestion des quiz : import d’un QCM et consultation des quiz existants.",
+      "caption": "Gestion des quiz : import d’un QCM et consultation des quiz existants."
+    },
+    {
+      "file": "resultats-quiz.png",
+      "alt_text": "Résultats par quiz : scores, tentatives et repérage des étudiants à accompagner.",
+      "caption": "Résultats par quiz : scores, tentatives et repérage des étudiants à accompagner. Noms anonymisés."
+    },
+    {
+      "file": "gestion-utilisateurs.png",
+      "alt_text": "Gestion des utilisateurs : import CSV et consultation des rôles.",
+      "caption": "Gestion des utilisateurs : import CSV et consultation des rôles. Noms des étudiants anonymisés."
+    }
+  ]
 }
